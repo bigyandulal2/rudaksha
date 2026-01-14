@@ -1,26 +1,75 @@
+/* app/globals.css */
 @import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-background-o:  #FFF5ED;
+  --color-background-w:  #ffffff;
+  --color-background-b:  #1F1F1F;
+  --color-background-do: #EDDED0;
+  --color-background-lo: #fff5ED;
+  --color-background-r:   #B31A2B;
+  --color-background-gr:   #000000;
+  --color-background-star: #881912;
+  --color-background-dlo:  #F1E7DE;
+
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Base styles */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #1F1F1F;
   }
+
+
+  
+  
+
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Components */
+@layer components {
+  .center-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .btn{
+     padding: 8px;
+     border-radius: 8px;
+     cursor: pointer;
+  }
+ .btn-black{
+   background-color: #000000;
+   color: #ffffff;
+ }
+ .containers{
+   @apply max-w-[1800px];
+ }
+ .section-container{
+   @apply max-w-[1400px] px-[89px]  m-auto; 
+ }
+ .container-padding{
+   @apply !px-[89px];
+ }
+ 
+  
+}
+
+/* Utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+ 
+
+  /* .container{
+    padding-right: 0px;
+  } */
+  
 }
